@@ -1,1 +1,3 @@
 [[Create a swap partition]] - Steps to create and mount a swap partition in Linux on a ZedBoard. The ZedBoard has limited memory so doing anything substantive requires a swap partition.
+
+[[Build GNU Radio from source]] - Steps to build GNU Radio from source and have access to the B210, HackRF, and AD9361 on the ZedBoard. Using Pybombs didn't work in my instance and the magic script that downloads all the source and builds GNU Radio made assumptions about the destination directory that didn't always work.

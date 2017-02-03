@@ -1,0 +1,1 @@
+[[Create a swap partition]] - Steps to create and mount a swap partition in Linux on a ZedBoard. The ZedBoard has limited memory so doing anything substantive requires a swap partition.

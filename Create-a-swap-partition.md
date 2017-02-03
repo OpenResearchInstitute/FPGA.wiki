@@ -11,7 +11,7 @@
 
 * Write a new GPT partition table
 
-* Create a partition, with a size of 4096MB of type linux-swap
+* Create a partition, with a size of 4096MB of type linux-swap. I admit a 4GB swap on an SSD is massive overkill.
 
 * Write the changes. Note the swap device (/dev/sda1 in my case)
 
